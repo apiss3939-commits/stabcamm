@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.stabcam"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.stabcam"
@@ -29,7 +29,7 @@ android {
 }
 
 dependencies {
-    val cameraxVersion = "1.3.4"
+    val cameraxVersion = "1.4.1"
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.activity:activity-ktx:1.9.0")
     implementation("androidx.camera:camera-core:$cameraxVersion")
